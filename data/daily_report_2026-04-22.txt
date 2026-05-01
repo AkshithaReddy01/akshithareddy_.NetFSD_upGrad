@@ -1,0 +1,62 @@
+
+============================================================
+DAILY IT SERVICE DESK REPORT
+Date: 2026-04-22
+============================================================
+
+SUMMARY STATISTICS
+------------------
+Total Tickets Raised: 13
+Open Tickets: 13
+Closed Tickets: 0
+High Priority Tickets: 5
+SLA Breached Tickets: 0
+
+PRIORITY BREAKDOWN
+------------------
+P1 (Critical): 2
+P2 (High): 3
+P3 (Medium): 7
+P4 (Low): 1
+
+DEPARTMENT BREAKDOWN
+-------------------
+IT: 3
+Various: 3
+Finance: 2
+Sales: 1
+HR: 1
+Operations: 1
+Marketing: 1
+Admin: 1
+
+CATEGORY BREAKDOWN
+-----------------
+Printer: 4
+Server Down: 1
+Internet Down: 1
+Laptop Slow: 1
+Password Reset: 1
+Outlook: 1
+Disk Space: 1
+CPU: 1
+Application: 1
+Server: 1
+
+PERFORMANCE METRICS
+-------------------
+Average Resolution Time: 0.0 hours
+Resolution Rate: 0.0% (if total_tickets > 0 else 0)
+SLA Compliance Rate: 100.0% (if total_tickets > 0 else 0)
+
+RECENT ACTIVITY
+--------------
+TICKET-7A4DE310 - Server Down - Open - P1
+TICKET-95440F24 - Internet Down - Open - P2
+TICKET-7AB14E04 - Laptop Slow - Open - P3
+TICKET-766A6C47 - Password Reset - Open - P4
+TICKET-045BF839 - Printer - Open - P3
+
+============================================================
+End of Daily Report
+============================================================

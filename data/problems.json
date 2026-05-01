@@ -1,0 +1,36 @@
+[
+  {
+    "problem_id": "PROB-03D3D581",
+    "issue_type": "Printer",
+    "related_tickets": [
+      "TICKET-045BF839",
+      "TICKET-BC3873E7",
+      "TICKET-05CF8768",
+      "TICKET-9E151B79",
+      "TICKET-339C9BFC"
+    ],
+    "occurrence_count": 5,
+    "status": "Under Investigation",
+    "created_date": "2026-04-24 11:00:50",
+    "root_cause": "",
+    "workaround": "",
+    "permanent_solution": ""
+  },
+  {
+    "problem_id": "PROB-AF22",
+    "issue_type": "Laptop",
+    "related_tickets": [
+      "TICKET-9C1A",
+      "TICKET-7586",
+      "TICKET-6801",
+      "TICKET-1152",
+      "TICKET-819F"
+    ],
+    "occurrence_count": 5,
+    "status": "Under Investigation",
+    "created_date": "2026-04-30 08:49:25",
+    "root_cause": "",
+    "workaround": "",
+    "permanent_solution": ""
+  }
+]

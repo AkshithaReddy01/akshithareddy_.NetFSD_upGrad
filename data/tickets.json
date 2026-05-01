@@ -1,0 +1,80 @@
+[
+  {
+    "ticket_id": "TICKET-5394",
+    "employee_name": "User",
+    "department": "IT",
+    "issue_description": "Test",
+    "category": "Laptop",
+    "priority": "P1",
+    "status": "Open",
+    "created_date": "2026-05-01 13:38:17",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 21:38:17",
+    "ticket_type": "Ticket"
+  },
+  {
+    "ticket_id": "TICKET-AA59",
+    "employee_name": "User",
+    "department": "IT",
+    "issue_description": "Test",
+    "category": "Laptop",
+    "priority": "P2",
+    "status": "Open",
+    "created_date": "2026-05-01 13:38:17",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 21:38:17",
+    "ticket_type": "Ticket"
+  },
+  {
+    "ticket_id": "TICKET-8092",
+    "employee_name": "User",
+    "department": "IT",
+    "issue_description": "Test",
+    "category": "Laptop",
+    "priority": "P3",
+    "status": "Open",
+    "created_date": "2026-05-01 13:38:17",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 21:38:17",
+    "ticket_type": "Ticket"
+  },
+  {
+    "ticket_id": "TICKET-5711",
+    "employee_name": "User",
+    "department": "IT",
+    "issue_description": "Test",
+    "category": "Laptop",
+    "priority": "P1",
+    "status": "Open",
+    "created_date": "2026-05-01 13:38:17",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 21:38:17",
+    "ticket_type": "Ticket"
+  },
+  {
+    "ticket_id": "TICKET-DBC9",
+    "employee_name": "User",
+    "department": "IT",
+    "issue_description": "Test",
+    "category": "Laptop",
+    "priority": "P3",
+    "status": "Open",
+    "created_date": "2026-05-01 13:38:17",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 21:38:17",
+    "ticket_type": "Ticket"
+  },
+  {
+    "ticket_id": "TICKET-A690",
+    "employee_name": "Akshitha",
+    "department": "IT",
+    "issue_description": "printer",
+    "category": "printer",
+    "priority": "P3",
+    "status": "Open",
+    "created_date": "2026-05-01 14:09:01",
+    "resolution_date": null,
+    "sla_deadline": "2026-05-01 22:09:01",
+    "ticket_type": "Ticket"
+  }
+]

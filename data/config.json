@@ -1,0 +1,22 @@
+{
+  "sla_hours": {
+    "P1": 1,
+    "P2": 4,
+    "P3": 8,
+    "P4": 24
+  },
+  "escalation_hours": {
+    "P1": 0.5,
+    "P2": 2,
+    "P3": 6,
+    "P4": 18
+  },
+  "system_thresholds": {
+    "cpu_percent": 90,
+    "memory_percent": 95,
+    "disk_percent": 10
+  },
+  "problem_threshold": 5,
+  "backup_interval_hours": 24,
+  "log_retention_days": 30
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "problem_id": "PROB-K1L2",
+    "issue_type": "Printer",
+    "related_tickets": ["TICKET-A1B2", "TICKET-C3D4", "TICKET-E5F6", "TICKET-G7H8", "TICKET-I9J0"],
+    "occurrence_count": 5,
+    "status": "Under Investigation",
+    "created_date": "2026-04-30 12:00:00",
+    "root_cause": "Network connectivity issues with printer server",
+    "workaround": "Use printer on second floor temporarily",
+    "permanent_solution": "Update printer drivers and reset network configuration"
+  },
+  {
+    "problem_id": "PROB-M3N4",
+    "issue_type": "Laptop",
+    "related_tickets": ["TICKET-O5P6", "TICKET-Q7R8"],
+    "occurrence_count": 2,
+    "status": "Resolved",
+    "created_date": "2026-04-29 16:00:00",
+    "root_cause": "Outdated antivirus software causing performance issues",
+    "workaround": "Disable real-time scanning temporarily",
+    "permanent_solution": "Updated antivirus to latest version across all laptops"
+  }
+]

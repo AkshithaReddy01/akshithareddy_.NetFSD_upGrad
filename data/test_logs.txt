@@ -1,0 +1,3 @@
+[2026-04-30 08:49:58] INFO: Test info message
+[2026-04-30 08:49:58] WARNING: Test warning message
+[2026-04-30 08:49:58] ERROR: Test error message

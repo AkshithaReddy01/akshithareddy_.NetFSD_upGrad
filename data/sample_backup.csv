@@ -1,0 +1,6 @@
+ticket_id,employee_name,department,issue_description,category,priority,status,created_date,resolution_date,sla_deadline,ticket_type
+TICKET-A1B2,Alice Johnson,IT,Server is completely down and not responding,Server,P1,Open,2026-04-30 08:15:00,,2026-04-30 09:15:00,IncidentTicket
+TICKET-C3D4,Bob Smith,HR,Need password reset for email account,Password,P4,Closed,2026-04-30 09:30:00,2026-04-30 09:45:00,2026-05-01 09:30:00,ServiceRequest
+TICKET-E5F6,Carol White,Finance,Laptop running very slow, taking 10 minutes to boot,Laptop,P3,In Progress,2026-04-30 10:00:00,,2026-04-30 18:00:00,Ticket
+TICKET-G7H8,David Brown,Operations,Internet connection keeps dropping every 5 minutes,Internet,P2,Open,2026-04-30 11:15:00,,2026-04-30 15:15:00,IncidentTicket
+TICKET-I9J0,Emma Davis,IT,Printer not working, showing offline status,Printer,P3,Closed,2026-04-29 14:30:00,2026-04-30 08:00:00,2026-04-29 22:30:00,Ticket

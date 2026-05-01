@@ -1,0 +1,15 @@
+# Smart IT Service Desk - Requirements
+# Core Python dependencies for IT Service Desk automation system
+
+# System monitoring library
+psutil>=5.8.0
+
+# Optional: For enhanced logging (if needed in future)
+# colorlog>=6.0.0
+
+# Optional: For advanced debugging (if needed in future)
+# pdb++>=0.10.0
+
+# Note: This project uses only Python standard library modules:
+# - json, csv, os, sys, datetime, uuid, typing, collections, enum, logging
+# - No external dependencies required for core functionality

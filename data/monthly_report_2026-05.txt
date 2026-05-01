@@ -1,0 +1,64 @@
+
+============================================================
+MONTHLY IT SERVICE DESK REPORT
+Period: 2026-05
+============================================================
+
+EXECUTIVE SUMMARY
+-----------------
+Total Tickets: 2
+Open Tickets: 2
+Closed Tickets: 0
+Overall Resolution Rate: 0.0%
+
+KEY INSIGHTS
+------------
+Most Common Issue: Laptop (1 occurrences)
+Department with Most Incidents: IT (1 tickets)
+Average Resolution Time: 0.0 hours
+High Priority Tickets: 0
+SLA Breached Tickets: 0
+
+PRIORITY DISTRIBUTION
+---------------------
+P1: 0 (0.0%)
+P2: 0 (0.0%)
+P3: 1 (50.0%)
+P4: 1 (50.0%)
+
+SLA PERFORMANCE BY PRIORITY
+----------------------------
+P1: 0 tickets, 0 breached, 0.0% compliant
+P2: 0 tickets, 0 breached, 0.0% compliant
+P3: 1 tickets, 0 breached, 100.0% compliant
+P4: 1 tickets, 0 breached, 100.0% compliant
+
+TOP 10 ISSUE CATEGORIES
+-----------------------
+Laptop: 1 (50.0%)
+Password: 1 (50.0%)
+
+DEPARTMENT BREAKDOWN
+-------------------
+IT: 1 (50.0%)
+HR: 1 (50.0%)
+
+WEEKLY TRENDS
+-------------
+Week 18: 2 tickets, 0 closed (0.0% rate)
+
+PROBLEM RECORDS
+---------------
+Total Problem Records: 0
+
+RECOMMENDATIONS
+---------------
+1. Focus on resolving Laptop issues - most frequent problem
+2. Provide additional support to IT department
+3. Maintain good SLA performance
+4. Continue proactive monitoring
+5. Maintain efficient resolution times
+
+============================================================
+End of Monthly Report
+============================================================
